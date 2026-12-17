@@ -26,7 +26,7 @@ func defaultSocketPath() string {
 	if err != nil {
 		return "/tmp/vpokd.sock"
 	}
-	return filepath.Join(home, ".vpok", ".vpokd.sock")
+	return filepath.Join(home, ".vpok", "vpokd.sock")
 }
 
 func defaultStorePath() string {
